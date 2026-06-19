@@ -267,7 +267,7 @@ python3 Analysis_3gamma.py
 
 W folderze projektu znajdują się również przykładowe wyniki działania programu:
 
-- `sample_ops_decay.tsv` – plik zawierający 10 0000 wygenerowanych rozpadów ortopozytonium (o-Ps → 3γ),
+- `sample_ops_decay.tsv` – plik zawierający 10 000 wygenerowanych rozpadów ortopozytonium (o-Ps → 3γ),
 - `sample_pps_decay.tsv` – plik zawierający 10 000 wygenerowanych rozpadów parapozytonium (p-Ps → 2γ),
 - zestaw wykresów wygenerowanych przez skrypt `Analysis_3gamma.py` dla próbki 1 000 000 rozpadów o-Ps.
 
